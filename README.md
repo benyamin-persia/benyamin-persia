@@ -9,7 +9,7 @@
 <p align="center"><strong>Software engineering · automation · AI tools</strong></p>
 
 <p align="center">
-  <a href="#selected-work">Selected work</a> ·
+  <a href="#ai--emerging-technology">AI &amp; emerging technology</a> ·
   <a href="#what-i-build">What I build</a> ·
   <a href="#about-the-profile-card">About the profile card</a> ·
   <a href="https://github.com/benyamin-persia?tab=repositories">All repositories</a>
@@ -17,13 +17,18 @@
 
 ---
 
-## Selected work
+## AI & emerging technology
 
-| Project | Overview |
+| Repository | Focus |
 | --- | --- |
-| [UI Caliber](https://github.com/benyamin-persia/uicaliber) | A visual coding assistant for selecting web page elements and sending them to Cursor. |
-| [QA Tech Builder](https://github.com/benyamin-persia/qa-tech-builder) | A responsive MERN app for building compatible QA technology stacks, with filtering and animations. |
-| [Live Fact Check Overlay](https://github.com/benyamin-persia/Fact-Check-phone-overlay) | An Android experiment exploring on-screen claim detection and fact checking in a floating overlay. |
+| [ai-resources](https://github.com/benyamin-persia/ai-resources) · **My project** | A curated collection of videos, repositories, guides, and books on LLMs, AI engineering, and agents. |
+| [GR00T Whole-Body Control](https://github.com/benyamin-persia/GR00T-WholeBodyControl) · fork of [NVIDIA](https://github.com/NVlabs/GR00T-WholeBodyControl) | Models and tools for developing humanoid robot controllers. |
+| [NVIDIA Skills](https://github.com/benyamin-persia/NVIDIA-skills) · fork of [NVIDIA](https://github.com/NVIDIA/skills) | Agent skills for physical AI, robotics, simulation, CUDA, and RAG. |
+| [Open Generative AI](https://github.com/benyamin-persia/Open-Generative-AI) · fork of [Anil-matcha](https://github.com/Anil-matcha/Open-Generative-AI) | An open-source studio for AI image and video generation. |
+| [RuView](https://github.com/benyamin-persia/RuView) · fork of [ruvnet](https://github.com/ruvnet/RuView) | Wi-Fi sensing for spatial intelligence, presence, and vital-sign monitoring. |
+| [VibeVoice](https://github.com/benyamin-persia/VibeVoice) · fork of [Microsoft](https://github.com/microsoft/VibeVoice) | Open-source frontier voice AI. |
+
+*Forks are labeled and linked to their original projects.*
 
 ## What I build
 
